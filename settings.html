@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>الإعدادات — Pinkgram</title><link rel="stylesheet" href="./assets/css/style.css"/></head>
+<body>
+<header class="topbar glass">
+  <a class="brand small" href="./feed.html"><span class="brand-mark"></span><b>Pinkgram</b></a>
+  <nav class="top-actions"><a href="./profile.html">◉</a></nav>
+</header>
+<main class="settings-shell">
+  <section class="glass card">
+    <h2>المظهر</h2>
+    <label class="switch"><span>الوضع الداكن</span><input type="checkbox" id="darkToggle"/><i></i></label>
+    <label class="switch"><span>حركات مبسّطة</span><input type="checkbox" id="reduceMotion"/><i></i></label>
+  </section>
+  <section class="glass card">
+    <h2>الخصوصية</h2>
+    <label class="switch"><span>حساب خاص</span><input type="checkbox" id="privateAcc"/><i></i></label>
+    <label class="switch"><span>إظهار الحالة</span><input type="checkbox" id="showStatus" checked/><i></i></label>
+  </section>
+  <section class="glass card">
+    <h2>الحساب</h2>
+    <button class="btn-ghost" id="clearBtn">مسح البيانات المحلية</button>
+    <button class="btn-primary" id="logoutBtn">تسجيل الخروج</button>
+  </section>
+</main>
+<div id="toast" class="toast"></div>
+<script src="./assets/js/data.js"></script><script src="./assets/js/ui.js"></script><script src="./assets/js/settings.js"></script>
+</body></html>

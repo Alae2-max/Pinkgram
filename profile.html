@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>حسابي — Pinkgram</title><link rel="stylesheet" href="./assets/css/style.css"/></head>
+<body>
+<header class="topbar glass">
+  <a class="brand small" href="./feed.html"><span class="brand-mark"></span><b>Pinkgram</b></a>
+  <nav class="top-actions"><a href="./settings.html">⚙</a><a href="./feed.html">⌂</a></nav>
+</header>
+<main class="profile-shell">
+  <section class="profile-head glass">
+    <div class="avatar-xl" id="pAvatar"></div>
+    <div class="profile-meta">
+      <div class="profile-name-row">
+        <h1 id="pName">…</h1>
+        <button class="btn-ghost" id="editBtn">تعديل الملف</button>
+      </div>
+      <ul class="profile-stats">
+        <li><b id="sPosts">0</b><span>منشور</span></li>
+        <li><b id="sFollowers">0</b><span>متابع</span></li>
+        <li><b id="sFollowing">0</b><span>يتابع</span></li>
+      </ul>
+      <p id="pBio" class="bio"></p>
+    </div>
+  </section>
+  <div class="highlights" id="highlights"></div>
+  <div class="tabs">
+    <button class="tab active" data-tab="posts">▦ منشورات</button>
+    <button class="tab" data-tab="reels">▷ ريلز</button>
+    <button class="tab" data-tab="saved">♡ محفوظات</button>
+    <button class="tab" data-tab="tagged">◎ مُشار</button>
+  </div>
+  <section class="grid3" id="pGrid"></section>
+</main>
+<nav class="bottombar glass">
+  <a href="./feed.html">⌂</a><a href="./explore.html">◇</a><a href="./create.html" class="fab">＋</a><a href="./reels.html">▷</a><a href="./profile.html" class="active">◉</a>
+</nav>
+<div id="toast" class="toast"></div><div id="modalRoot"></div>
+<script src="./assets/js/data.js"></script><script src="./assets/js/ui.js"></script><script src="./assets/js/profile.js"></script>
+</body></html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>منشور جديد — Pinkgram</title><link rel="stylesheet" href="./assets/css/style.css"/></head>
+<body>
+<header class="topbar glass">
+  <a class="brand small" href="./feed.html"><span class="brand-mark"></span><b>Pinkgram</b></a>
+</header>
+<main class="create-shell">
+  <section class="glass create-card">
+    <h1>إنشاء منشور</h1>
+    <label class="drop" id="drop">
+      <input type="file" id="file" accept="image/*" hidden/>
+      <div id="dropInner">
+        <div class="drop-ic">＋</div>
+        <p>اسحب صورة أو انقر للاختيار</p>
+      </div>
+    </label>
+    <textarea id="caption" placeholder="اكتب وصفًا… #وسم" rows="3"></textarea>
+    <div class="row">
+      <button class="btn-ghost" id="draftBtn">حفظ كمسودة</button>
+      <button class="btn-primary" id="publishBtn">نشر</button>
+    </div>
+  </section>
+</main>
+<div id="toast" class="toast"></div>
+<script src="./assets/js/data.js"></script><script src="./assets/js/ui.js"></script><script src="./assets/js/create.js"></script>
+</body></html>

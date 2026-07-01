@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>الرسائل — Pinkgram</title><link rel="stylesheet" href="./assets/css/style.css"/></head>
+<body>
+<header class="topbar glass">
+  <a class="brand small" href="./feed.html"><span class="brand-mark"></span><b>Pinkgram</b></a>
+  <nav class="top-actions"><a href="./feed.html">⌂</a></nav>
+</header>
+<main class="chat-shell">
+  <aside class="chat-list glass" id="chatList"></aside>
+  <section class="chat-view glass">
+    <header class="chat-head" id="chatHead">اختر محادثة</header>
+    <div class="chat-body" id="chatBody"></div>
+    <form class="chat-input" id="chatForm">
+      <button type="button" class="ic" title="ملصقات">☺</button>
+      <input id="chatText" placeholder="اكتب رسالة…" autocomplete="off"/>
+      <button type="button" class="ic" title="صوت">🎙</button>
+      <button class="send" type="submit">↑</button>
+    </form>
+  </section>
+</main>
+<div id="toast" class="toast"></div>
+<script src="./assets/js/data.js"></script><script src="./assets/js/ui.js"></script><script src="./assets/js/messages.js"></script>
+</body></html>
